@@ -45,5 +45,3 @@ Each reviewer gets the same diff or code scope. In a diff review, Codex checks w
 ## License
 
 Distributed under the GNU General Public License, version 3. [Full license text](LICENSE)
-
-The six assignments and their reviewer styles follow the `pi-adv-review-six` workflow. The briefs are written for Codex subagents and are included with the skill.

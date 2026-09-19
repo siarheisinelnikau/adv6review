@@ -1,6 +1,6 @@
 ---
 name: adv6review
-description: Run a read-only code review with six independent Codex reviewers. Use for requests for adv6review, pi-adv-review-six, or a six-perspective review of local changes, a branch, a pull request, or a code scope.
+description: Run a read-only code review with six independent Codex reviewers. Use for requests for adv6review or a six-perspective review of local changes, a branch, a pull request, or a code scope.
 ---
 
 # Adv6 Review
