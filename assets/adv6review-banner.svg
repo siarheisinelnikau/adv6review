@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="312" viewBox="0 0 1120 312" role="img" aria-labelledby="title description">
+  <title id="title">Six perspectives. One review.</title>
+  <desc id="description">Six colored reviewer nodes converge on a single report.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#131d30"/>
+      <stop offset="1" stop-color="#101626"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#34486a" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#34486a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a4b4d8" stroke-opacity="0.1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="312" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="312" fill="url(#background)"/>
+    <ellipse cx="857" cy="148" rx="295" ry="235" fill="url(#halo)"/>
+    <rect x="620" width="500" height="312" fill="url(#grid)"/>
+    <path d="M630 49v214" stroke="#647596" stroke-opacity="0.45"/>
+    <rect x="48" y="55" width="32" height="4" rx="2" fill="#5eead4"/>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="48" y="101" fill="#a4b4d8" font-size="17" font-weight="700" letter-spacing="3">CODE REVIEW FOR CODEX</text>
+      <text x="45" y="178" fill="#f0f5ff" font-size="60" font-weight="700" letter-spacing="-2">Six perspectives.</text>
+      <text x="45" y="244" fill="#5eead4" font-size="60" font-weight="700" letter-spacing="-2">One review.</text>
+    </g>
+    <g fill="none" stroke-width="1.5">
+      <circle cx="870" cy="156" r="79" stroke="#415274" stroke-dasharray="3 7"/>
+      <circle cx="870" cy="156" r="106" stroke="#415274" stroke-opacity="0.55"/>
+      <path d="M758 83l77 44M732 156h102M758 229l77-44M982 83l-77 44M1008 156H906M982 229l-77-44" stroke="#7587a9"/>
+    </g>
+    <g fill="#18263d" stroke-width="2">
+      <circle cx="758" cy="83" r="14" stroke="#5eead4"/>
+      <circle cx="732" cy="156" r="14" stroke="#93c5fd"/>
+      <circle cx="758" cy="229" r="14" stroke="#c4b5fd"/>
+      <circle cx="982" cy="83" r="14" stroke="#f9a8d4"/>
+      <circle cx="1008" cy="156" r="14" stroke="#fde68a"/>
+      <circle cx="982" cy="229" r="14" stroke="#bef264"/>
+    </g>
+    <circle cx="758" cy="83" r="4" fill="#5eead4"/>
+    <circle cx="732" cy="156" r="4" fill="#93c5fd"/>
+    <circle cx="758" cy="229" r="4" fill="#c4b5fd"/>
+    <circle cx="982" cy="83" r="4" fill="#f9a8d4"/>
+    <circle cx="1008" cy="156" r="4" fill="#fde68a"/>
+    <circle cx="982" cy="229" r="4" fill="#bef264"/>
+    <rect x="830" y="106" width="80" height="100" rx="14" fill="#1d3150" stroke="#9df4e2" stroke-width="2"/>
+    <path d="M849 132h23m-23 13h42m-42 13h42" fill="none" stroke="#9db3d7" stroke-width="3" stroke-linecap="round"/>
+    <path d="m855 178 7 7 15-16" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="0.5" y="0.5" width="1119" height="311" rx="25.5" fill="none" stroke="#344360"/>
+  </g>
+</svg>

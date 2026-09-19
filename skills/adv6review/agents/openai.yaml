@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adv6 Review"
+  short_description: "Review code from six independent perspectives"
+  default_prompt: "Use $adv6review to review my current changes and report verified findings."
