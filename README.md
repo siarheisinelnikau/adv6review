@@ -31,14 +31,14 @@ For a pull request, Codex needs access to the diff. The six independent passes u
 
 ## How it works
 
-| Perspective | What it checks |
-| --- | --- |
-| Correctness | Caller contracts, edge cases, and regressions |
-| Security | Input validation, access controls, and sensitive data |
-| Concurrency | Races, cancellation, retries, and cleanup |
-| Tests | Missing scenarios and assertions that miss regressions |
-| Simplicity | Unnecessary dependencies, abstractions, and maintenance cost |
-| Observability | Error messages, diagnostic signals, and degraded behavior |
+| Reviewer brief | Style | What it checks |
+| --- | --- | --- |
+| [Correctness](skills/adv6review/references/correctness.md) | Standard | Caller contracts, edge cases, and regressions |
+| [Security](skills/adv6review/references/security.md) | Adversarial | Input validation, access controls, and sensitive data |
+| [Concurrency](skills/adv6review/references/concurrency.md) | Adversarial | Races, cancellation, retries, and cleanup |
+| [Tests](skills/adv6review/references/tests.md) | Standard | Missing scenarios and assertions that miss regressions |
+| [Simplicity](skills/adv6review/references/simplicity.md) | Skeptical | Unnecessary dependencies, abstractions, and maintenance cost |
+| [Observability](skills/adv6review/references/observability.md) | Standard | Error messages, diagnostic signals, and degraded behavior |
 
 Each reviewer gets the same diff or code scope. In a diff review, Codex checks whether the change introduces or exposes each reported defect. It merges duplicates by root cause and orders the findings by severity. Each finding points to the relevant code and explains the trigger, impact, and a focused fix. The review leaves the files and Git history untouched.
 
@@ -46,4 +46,4 @@ Each reviewer gets the same diff or code scope. In a diff review, Codex checks w
 
 Distributed under the GNU General Public License, version 3. [Full license text](LICENSE)
 
-The six-reviewer format was inspired by the `pi-adv-review-six` workflow.
+The six assignments and their reviewer styles follow the `pi-adv-review-six` workflow. The briefs are written for Codex subagents and are included with the skill.

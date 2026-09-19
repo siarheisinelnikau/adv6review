@@ -15,20 +15,24 @@ For a diff review, report defects the change introduces, exacerbates, or makes r
 
 ## Assign independent reviewers
 
-If delegation is available and permitted, start one Codex subagent per perspective before waiting. Give each reviewer the same scope, comparison and requirements, plus their assigned perspective and the reporting contract below. Keep findings from one reviewer out of the other reviewers' briefs.
+Read the six briefs below. Each combines a reviewer style with a distinct assignment. If delegation is available and permitted, start one Codex subagent per perspective before waiting. Include the assigned brief and reporting instructions in each task, along with the same repository, comparison, and requirements. Collect the responses independently before sharing or consolidating findings.
 
-| Perspective | Assignment |
+| Perspective | Reviewer style |
 | --- | --- |
-| Correctness | Follow changed execution paths through their callers. Look for contract violations, missed edge cases, incorrect error handling, and regressions. |
-| Security | Examine input validation, permissions, trust boundaries, and sensitive data handling. Ground findings in the code and propose defensive corrections. |
-| Concurrency | Inspect interleavings, cancellation, retry behavior, and cleanup. Identify the specific ordering that exposes a defect. |
-| Tests | Map assertions to changed behavior. Identify a specific regression that the existing tests would let through. |
-| Simplicity | Look for new dependencies, abstractions, or configuration that create a concrete maintenance or compatibility problem. Offer a smaller viable change. |
-| Observability | Follow errors and degraded states to the people who need to act on them. Flag missing or misleading signals when they change how an incident can be diagnosed or resolved. |
+| [Correctness](references/correctness.md) | Standard |
+| [Security](references/security.md) | Adversarial |
+| [Concurrency](references/concurrency.md) | Adversarial |
+| [Tests](references/tests.md) | Standard |
+| [Simplicity](references/simplicity.md) | Skeptical |
+| [Observability](references/observability.md) | Standard |
 
-Ask each reviewer to report only findings supported by evidence. Each finding needs a severity based on impact and likelihood, the smallest relevant file and line range, the condition that triggers the issue, the resulting impact, and a focused correction. Record the areas inspected and any evidence gaps, including when there are zero findings. Use read-only verification that leaves the working tree and external systems untouched. Distinguish behavior inferred from inspection from behavior verified by an executed check.
+### Reviewer reporting instructions
 
-If a reviewer is unavailable or returns unusable results, inspect that perspective yourself and disclose any remaining coverage gaps. State when some or all perspectives were reviewed directly.
+- Return actionable findings supported by evidence. For each finding, give a severity based on impact and likelihood, the smallest relevant file and line range, the trigger, the observed or expected impact, and a focused correction.
+- List the code and tests you inspected, any checks you actually ran, and any coverage gaps. Mark an empty findings list explicitly so the lead can distinguish a clean pass from a missing result.
+- Use read-only verification that leaves the working tree and external systems untouched. Label conclusions inferred from code separately from behavior confirmed by a check.
+
+If a reviewer is unavailable or returns unusable results, use the same brief to inspect that perspective directly. Report which passes were handled directly and any gaps that remain.
 
 ## Verify and report
 
